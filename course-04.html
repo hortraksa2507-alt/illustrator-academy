@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pen Tool Mastery — Illustrator Academy</title>
+  <meta name="description" content="The cornerstone of professional vector work. Build complete mastery of anchor points, bézier handles, smooth vs. corner points, and path editing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION
+       ══════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo" aria-label="Illustrator Academy home">
+      <div class="nav__logo-mark" aria-hidden="true">Ai</div>
+      <span class="nav__logo-text">Illustrator Academy</span>
+    </a>
+    <ul class="nav__links" id="nav-links" role="list">
+      <li><a href="index.html#courses">Courses</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Community</a></li>
+      <li><a href="#">Resources</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="index.html#courses" class="btn btn--primary">Start learning — Free</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       COURSE HERO
+       ══════════════════════════════════════════ -->
+  <section class="course-hero" aria-labelledby="course-title">
+    <!-- Background -->
+    <div class="course-hero__bg" style="background:linear-gradient(135deg,#2a1a3d 0%,#180f27 100%);" aria-hidden="true"></div>
+    <div class="course-hero__overlay" aria-hidden="true"></div>
+
+    <div class="course-hero__inner">
+      <div class="course-hero__content">
+
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Courses</a>
+          <span aria-hidden="true">›</span>
+          <a href="index.html#courses">Drawing</a>
+          <span aria-hidden="true">›</span>
+          <strong>Pen Tool Mastery</strong>
+        </nav>
+
+        <!-- Title + badges -->
+        <div class="course-hero__meta-row">
+          <span class="card-level-badge badge--intermediate" style="position:static;top:auto;right:auto;">Intermediate</span>
+          <span class="tag">Drawing</span>
+        </div>
+
+        <h1 id="course-title" style="font-family:'Fraunces',serif;font-size:clamp(28px,4vw,48px);font-weight:400;letter-spacing:-0.03em;color:var(--text);margin-bottom:16px;line-height:1.1;">
+          Pen Tool Mastery
+        </h1>
+
+        <p class="course-hero__desc">
+          The cornerstone of professional vector work. Build complete mastery of anchor points, bézier handles, smooth vs. corner points, and path editing — then apply it to trace any reference with pixel-perfect precision.
+        </p>
+
+        <!-- Meta row -->
+        <div class="course-hero__meta-row">
+          <div class="meta-item">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><rect x="1" y="2" width="12" height="10" rx="2" stroke="currentColor" stroke-width="1.3"/><path d="M1 5.5h12" stroke="currentColor" stroke-width="1.3"/><path d="M4.5 1v2M9.5 1v2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            15 lessons
+          </div>
+          <div class="meta-item">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3.2l2 1.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            1.5 hr
+          </div>
+          <div class="meta-item">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5 6C5 4.9 5.9 4 7 4s2 .9 2 2c0 1-.8 1.5-1.5 1.9V9.2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="7" cy="11" r=".9" fill="currentColor"/></svg>
+            2 quizzes
+          </div>
+        </div>
+
+        <!-- Subscription CTA or Start buttons -->
+        <div id="course-actions" class="course-hero__actions">
+          <!-- Injected by JS based on window.isSubscribed -->
+        </div>
+
+      </div><!-- /.course-hero__content -->
+
+      <!-- Course visual -->
+      <div class="course-hero__visual" aria-hidden="true">
+        <svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Pen tool illustration -->
+          <circle cx="100" cy="80" r="50" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" fill="none"/>
+          <!-- Anchor points -->
+          <circle cx="80" cy="60" r="4" fill="rgba(255,255,255,0.8)"/>
+          <circle cx="120" cy="60" r="4" fill="rgba(255,255,255,0.8)"/>
+          <circle cx="100" cy="100" r="4" fill="rgba(255,255,255,0.8)"/>
+          <!-- Bezier handles -->
+          <line x1="80" y1="60" x2="70" y2="40" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+          <line x1="120" y1="60" x2="130" y2="40" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+          <circle cx="70" cy="40" r="3" fill="rgba(255,255,255,0.5)"/>
+          <circle cx="130" cy="40" r="3" fill="rgba(255,255,255,0.5)"/>
+          <!-- Path curve -->
+          <path d="M80 60Q100 80 120 60" stroke="rgba(255,255,255,0.7)" stroke-width="2.5" fill="none"/>
+          <!-- Control lines -->
+          <line x1="100" y1="100" x2="100" y2="120" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+          <circle cx="100" cy="120" r="3" fill="rgba(255,255,255,0.4)"/>
+        </svg>
+      </div>
+
+    </div><!-- /.course-hero__inner -->
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       COURSE CONTENT (outline + main)
+       ══════════════════════════════════════════ -->
+  <div class="course-layout">
+
+    <!-- LEFT: Course Outline -->
+    <aside class="course-outline" aria-label="Course outline">
+      <div class="course-outline__header">
+        <h2 class="course-outline__title">Course Outline</h2>
+      </div>
+      <ul class="lesson-list" role="list">
+
+        <!-- Lesson 1: always unlocked -->
+        <li class="lesson-item lesson-item--active" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 1</div>
+            <div class="lesson-item__title">Pen Tool Introduction</div>
+          </div>
+          <span class="lesson-item__duration">5 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-2" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 2</div>
+            <div class="lesson-item__title">Drawing Straight Lines & Closed Shapes</div>
+          </div>
+          <span class="lesson-item__duration">6 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-3" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 3</div>
+            <div class="lesson-item__title">Smooth Points & Curved Paths</div>
+          </div>
+          <span class="lesson-item__duration">7 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-4" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 4</div>
+            <div class="lesson-item__title">Corner Points & Mixed Curves</div>
+          </div>
+          <span class="lesson-item__duration">6 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-5" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 5</div>
+            <div class="lesson-item__title">Combining Curve Types</div>
+          </div>
+          <span class="lesson-item__duration">7 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-6" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 6</div>
+            <div class="lesson-item__title">Adding & Removing Anchor Points</div>
+          </div>
+          <span class="lesson-item__duration">5 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-7" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 7</div>
+            <div class="lesson-item__title">Convert Anchor Point Tool</div>
+          </div>
+          <span class="lesson-item__duration">6 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-8" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 8</div>
+            <div class="lesson-item__title">Editing Paths with Direct Selection</div>
+          </div>
+          <span class="lesson-item__duration">6 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-9" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 9</div>
+            <div class="lesson-item__title">The Curvature Tool</div>
+          </div>
+          <span class="lesson-item__duration">5 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-10" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 10</div>
+            <div class="lesson-item__title">Smooth Shortcut Technique</div>
+          </div>
+          <span class="lesson-item__duration">5 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-11" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 11</div>
+            <div class="lesson-item__title">Tracing Reference Images</div>
+          </div>
+          <span class="lesson-item__duration">8 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-12" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 12</div>
+            <div class="lesson-item__title">Pen Game Practice</div>
+          </div>
+          <span class="lesson-item__duration">7 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-13" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 13</div>
+            <div class="lesson-item__title">Complex Path Construction</div>
+          </div>
+          <span class="lesson-item__duration">8 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-14" role="listitem">
+          <div class="lesson-item__icon" aria-label="Play lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 14</div>
+            <div class="lesson-item__title">Path Cleanup & Simplify</div>
+          </div>
+          <span class="lesson-item__duration">5 min</span>
+        </li>
+
+        <li class="lesson-item" id="lesson-15" role="listitem">
+          <div class="lesson-item__icon" aria-label="Take quiz">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 6C5.5 4.6 6.6 3.5 8 3.5s2.5 1.1 2.5 2.5c0 1.2-.9 1.9-1.8 2.3V9.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="8" cy="11.5" r=".9" fill="currentColor"/></svg>
+          </div>
+          <div class="lesson-item__info">
+            <div class="lesson-item__num">Lesson 15</div>
+            <div class="lesson-item__title">Quiz: Pen Tool Mastery</div>
+          </div>
+          <span class="lesson-item__badge" aria-label="Quiz">QUIZ</span>
+          <span class="lesson-item__duration">7 min</span>
+        </li>
+
+      </ul>
+    </aside>
+
+    <!-- RIGHT: Main content -->
+    <main class="course-main">
+
+      <!-- Video placeholder -->
+      <div class="video-placeholder" role="region" aria-label="Lesson video player" data-video-id="Rk-JGsriJ4o" data-instructor="Logos By Nick">
+        <div class="video-overlay">
+          <span class="video-placeholder__label">Lesson 1 · Pen Tool Introduction</span>
+          <div class="video-play-btn" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <path d="M10 7l14 7-14 7V7z" fill="white"/>
+            </svg>
+          </div>
+          <p class="video-placeholder__text">Click to play · Free course by Envato Tuts+</p>
+        </div>
+      </div>
+
+      <!-- Lesson info -->
+      <div class="content-section">
+        <h2 class="content-section__title">Pen Tool Introduction</h2>
+        <p class="content-section__body">
+          The Pen Tool is the most powerful — and most feared — tool in Illustrator. In this lesson, we demystify it completely. You'll understand why the Pen Tool creates vector paths (not pixel strokes), learn the difference between anchor points and handles, and make your first confident clicks to draw straight lines and basic closed shapes. By the end of this lesson, the Pen Tool will feel approachable.
+        </p>
+      </div>
+
+      <!-- Resources section -->
+      <div class="content-section">
+        <h3 class="content-section__title" style="font-size:17px;">Resources</h3>
+        <ul class="resource-list" aria-label="Lesson resources">
+
+          <li class="resource-item">
+            <div class="resource-item__icon" aria-hidden="true">.ai</div>
+            <span class="resource-item__name">Pen-Tool-Practice-Shapes.ai</span>
+            <a href="#" class="resource-item__lock" aria-label="Download file" style="color:var(--accent);">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M7 1v8M4 7l3 3 3-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M1 11h12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+            </a>
+          </li>
+
+          <li class="resource-item">
+            <div class="resource-item__icon" aria-hidden="true" style="font-size:11px;">.pdf</div>
+            <span class="resource-item__name">Keyboard-Shortcuts-Cheatsheet.pdf</span>
+            <a href="Keyboard-Shortcuts-Cheatsheet.pdf" target="_blank" class="resource-item__lock" aria-label="Download file" style="color:var(--accent);">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M7 1v8M4 7l3 3 3-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M1 11h12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+
+      <!-- Next lesson -->
+      <div class="next-lesson-row">
+        <a href="lesson-01-01.html" class="btn btn--primary btn--lg" id="next-lesson-btn">
+          Start Lesson 1 →
+        </a>
+      </div>
+
+    </main>
+  </div><!-- /.course-layout -->
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <div class="footer__logo-mark" aria-hidden="true">Ai</div>
+          <span class="footer__logo-text">Illustrator Academy</span>
+        </div>
+        <p class="footer__tagline">Master vector design at your own pace.</p>
+        <p class="footer__copy">© 2026 Illustrator Academy</p>
+      </div>
+      <div>
+        <div class="footer__col-heading">Courses</div>
+        <ul class="footer__links">
+          <li><a href="index.html#courses">For Beginners</a></li>
+          <li><a href="index.html#courses">For Intermediate</a></li>
+          <li><a href="index.html#courses">For Advanced</a></li>
+          <li><a href="index.html#courses">All Courses</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-heading">Platform</div>
+        <ul class="footer__links">
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Resources</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-heading">Company</div>
+        <ul class="footer__links">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span class="footer__bottom-text">Built for designers, by designers</span>
+      <div class="footer__social" aria-label="Social media links">
+        <a href="#" class="footer__social-link" aria-label="Follow on X (Twitter)">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12.6 2h2.4L9.84 6.88 16 14H11.2L7.44 9.76 3.12 14H.72l5.52-5.28L0 2h4.92l3.4 4.84L12.6 2zm-.84 10.8h1.32L4.32 3.36H2.88l8.88 9.44z" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Follow on Instagram">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="8" r="3.5" stroke="currentColor" stroke-width="1.4"/><circle cx="11.5" cy="4.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Watch on YouTube">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1" y="3" width="14" height="10" rx="3" stroke="currentColor" stroke-width="1.4"/><path d="M6.5 5.5l4 2.5-4 2.5V5.5z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+      <path d="M9 14V4M4 9l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="main.js"></script>
+  <script>
+    (function(){const a=document.getElementById('course-actions');if(a)a.innerHTML='<a href="lesson-01-01.html" class="btn btn--primary btn--lg">Start Course →</a><a href="lesson-01-01.html" class="btn btn--ghost btn--lg">Preview Lesson 1</a>';})();
+  </script>
+</body>
+</html>

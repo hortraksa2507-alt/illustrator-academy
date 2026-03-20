@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 1: Intro to the Interface — Illustrator Academy</title>
+  <meta name="description" content="Introduction to the Illustrator Interface — Lesson 1 of Workspace & Artboard Essentials" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Telegram Mini App SDK — must load before any other scripts -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION (minimal — player context)
+       ══════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo" aria-label="Illustrator Academy home">
+      <div class="nav__logo-mark" aria-hidden="true">Ai</div>
+      <span class="nav__logo-text">Illustrator Academy</span>
+    </a>
+    <ul class="nav__links" id="nav-links" role="list">
+      <li><a href="index.html#courses">Courses</a></li>
+      <li><a href="#">Community</a></li>
+      <li><a href="#">Resources</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="index.html#courses" class="btn btn--primary">Start learning — Free</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       PLAYER LAYOUT
+       ══════════════════════════════════════════ -->
+  <div class="player-layout">
+
+    <!-- LEFT: Sidebar -->
+    <aside class="player-sidebar" aria-label="Course navigation">
+
+      <!-- Back link -->
+      <a href="course-01.html" class="player-sidebar__back">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M10 3L4 8l6 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Workspace &amp; Artboard Essentials
+      </a>
+
+      <!-- Progress bar -->
+      <div class="player-progress">
+        <div class="player-progress__label">1 of 8 lessons complete</div>
+        <div class="player-progress__bar" role="progressbar" aria-valuenow="12" aria-valuemin="0" aria-valuemax="100" aria-label="Course progress: 12%">
+          <div class="player-progress__fill" style="width:12.5%"></div>
+        </div>
+      </div>
+
+      <!-- Lesson list -->
+      <ul class="player-lesson-list" role="list" aria-label="Lesson list">
+
+        <!-- Lesson 1: active / current -->
+        <li class="player-lesson-item player-lesson-item--active" role="listitem">
+          <div class="player-lesson-icon" aria-label="Currently playing">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M6.5 5.5l5 2.5-5 2.5V5.5z" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">Introduction to the Interface</div>
+          </div>
+          <span class="player-lesson-dur">5 min</span>
+        </li>
+
+        <!-- Lessons 2–8: all free and open -->
+        <li class="player-lesson-item" id="pl-2" role="listitem">
+          <div class="player-lesson-icon" aria-label="Play lesson">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 4.5l5 2.5-5 2.5V4.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">Setting Up Your Workspace</div>
+          </div>
+          <span class="player-lesson-dur">6 min</span>
+        </li>
+
+        <li class="player-lesson-item" id="pl-3" role="listitem">
+          <div class="player-lesson-icon" aria-label="Play lesson">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 4.5l5 2.5-5 2.5V4.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">Understanding Artboards</div>
+          </div>
+          <span class="player-lesson-dur">7 min</span>
+        </li>
+
+        <li class="player-lesson-item" id="pl-4" role="listitem">
+          <div class="player-lesson-icon" aria-label="Play lesson">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 4.5l5 2.5-5 2.5V4.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">Rulers, Guides &amp; Grids</div>
+          </div>
+          <span class="player-lesson-dur">5 min</span>
+        </li>
+
+        <li class="player-lesson-item" id="pl-5" role="listitem">
+          <div class="player-lesson-icon" aria-label="Play lesson">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 4.5l5 2.5-5 2.5V4.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">The Properties Panel</div>
+          </div>
+          <span class="player-lesson-dur">5 min</span>
+        </li>
+
+        <li class="player-lesson-item" id="pl-6" role="listitem">
+          <div class="player-lesson-icon" aria-label="Play lesson">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 4.5l5 2.5-5 2.5V4.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">Customizing Your Workspace</div>
+          </div>
+          <span class="player-lesson-dur">6 min</span>
+        </li>
+
+        <li class="player-lesson-item" id="pl-7" role="listitem">
+          <div class="player-lesson-icon" aria-label="Play lesson">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 4.5l5 2.5-5 2.5V4.5z" fill="currentColor"/></svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">Saving &amp; Exporting Basics</div>
+          </div>
+          <span class="player-lesson-dur">5 min</span>
+        </li>
+
+        <!-- Lesson 8: Quiz — open -->
+        <li class="player-lesson-item" id="pl-8" role="listitem">
+          <div class="player-lesson-icon" aria-label="Take quiz">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5 5.5C5 4.4 5.9 3.5 7 3.5s2 .9 2 2c0 1-.7 1.5-1.5 1.9v.6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="7" cy="10" r=".8" fill="currentColor"/></svg>
+          </div>
+          <div class="player-lesson-info">
+            <div class="player-lesson-title">Quiz: Interface Essentials</div>
+          </div>
+          <span class="player-lesson-dur">6 min</span>
+        </li>
+
+      </ul>
+
+      <!-- Mini stat -->
+      <div class="player-stats" aria-label="Your course progress">
+        <strong>1/8</strong> Lessons &nbsp;·&nbsp; <strong>0/1</strong> Quizzes
+      </div>
+
+    </aside><!-- /.player-sidebar -->
+
+    <!-- RIGHT: Main player area -->
+    <div class="player-main">
+
+      <!-- Sticky top mini-nav -->
+      <div class="player-topbar" role="navigation" aria-label="Lesson navigation">
+        <nav class="player-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html#courses">Courses</a>
+          <span aria-hidden="true">›</span>
+          <a href="index.html#courses">Interface</a>
+          <span aria-hidden="true">›</span>
+          <a href="course-01.html">Workspace &amp; Artboard Essentials</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">Lesson 1</span>
+        </nav>
+        <div class="player-nav-arrows">
+          <button class="player-nav-btn" disabled aria-label="Previous lesson" title="Previous lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M10 3L4 8l6 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button class="player-nav-btn" id="top-next-btn" aria-label="Next lesson" title="Next lesson">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M6 3l6 5-6 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable content area -->
+      <div class="player-scroll">
+
+        <!-- Video player -->
+        <div class="player-video" role="region" aria-label="Video player" tabindex="0" data-video-id="Ib8UBwu3yGA">
+          <div class="video-overlay">
+            <div class="player-play-btn" aria-label="Play video">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M10 7l14 7-14 7V7z" fill="white"/>
+              </svg>
+            </div>
+            <p class="player-video-label">Lesson 1 · Introduction to the Illustrator Interface · Free course by Envato Tuts+</p>
+          </div>
+        </div>
+
+        <!-- Lesson heading -->
+        <h1 class="player-lesson-heading">Introduction to the Illustrator Interface</h1>
+        <p class="player-lesson-meta">Lesson 1 of 8 &nbsp;·&nbsp; 5 minutes &nbsp;·&nbsp; Course: Workspace &amp; Artboard Essentials</p>
+
+        <!-- Notes section (collapsible) -->
+        <div class="notes-section">
+          <button class="notes-toggle" aria-expanded="false" aria-controls="notes-body">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M5 6h6M5 9h4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            Notes
+            <svg class="notes-toggle__arrow" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="notes-body" id="notes-body">
+            <textarea class="notes-textarea"
+              placeholder="Add your notes here..."
+              aria-label="Lesson notes"
+              rows="4"></textarea>
+          </div>
+        </div>
+
+        <!-- Resources -->
+        <div class="content-section" style="margin-top:28px;">
+          <h2 class="content-section__title" style="font-size:17px;">Resources</h2>
+          <ul class="resource-list" aria-label="Lesson resources">
+
+            <li class="resource-item">
+              <div class="resource-item__icon" aria-hidden="true">.ai</div>
+              <span class="resource-item__name">Workspace-Essentials-Starter-File.ai</span>
+              <a href="#" class="resource-item__lock" aria-label="Download file" style="color:var(--accent);">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M7 1v8M4 7l3 3 3-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M1 11h12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </a>
+            </li>
+
+            <li class="resource-item">
+              <div class="resource-item__icon" aria-hidden="true" style="font-size:11px;">.pdf</div>
+              <span class="resource-item__name">Keyboard-Shortcuts-Cheatsheet.pdf</span>
+              <a href="#" class="resource-item__lock" aria-label="Download file" style="color:var(--accent);">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M7 1v8M4 7l3 3 3-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M1 11h12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </a>
+            </li>
+
+          </ul>
+        </div>
+
+      </div><!-- /.player-scroll -->
+
+      <!-- Sticky bottom nav bar -->
+      <div class="player-bottombar" role="navigation" aria-label="Lesson progress navigation">
+        <button class="btn btn--ghost" disabled aria-label="Previous lesson — none available">
+          ← Previous
+        </button>
+        <span class="player-bottombar__indicator" aria-label="Lesson 1 of 8">1 / 8</span>
+        <a href="lesson-01-02.html" class="btn btn--primary" id="bottom-next-btn">
+          Next Lesson →
+        </a>
+      </div>
+
+    </div><!-- /.player-main -->
+
+  </div><!-- /.player-layout -->
+
+  <script src="main.js"></script>
+  <script>
+    /* ── Lesson player — all content free, no gates ── */
+    (function () {
+      /* Notes toggle */
+      const notesToggle = document.querySelector('.notes-toggle');
+      const notesBody   = document.querySelector('.notes-body');
+      if (notesToggle && notesBody) {
+        notesToggle.addEventListener('click', () => {
+          const isOpen = notesBody.classList.toggle('open');
+          notesToggle.classList.toggle('open', isOpen);
+          notesToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+
+      /* Next lesson buttons navigate freely — no paywall */
+      const goNext = (e) => { e.preventDefault(); window.location.href = 'lesson-01-02.html'; };
+      document.getElementById('bottom-next-btn').addEventListener('click', goNext);
+      document.getElementById('top-next-btn').addEventListener('click', goNext);
+    })();
+  </script>
+</body>
+</html>

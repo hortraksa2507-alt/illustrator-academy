@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Illustrator Academy — Master Vector Design</title>
+  <meta name="description" content="Structured learning paths with hands-on projects to master Adobe Illustrator — from basic shapes to professional illustration, branding, and print design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Telegram Mini App SDK — must load before any other scripts -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAVIGATION
+       ══════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav__logo" aria-label="Illustrator Academy home">
+      <div class="nav__logo-mark" aria-hidden="true">Ai</div>
+      <span class="nav__logo-text">Illustrator Academy</span>
+    </a>
+
+    <ul class="nav__links" id="nav-links" role="list">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">Community</a></li>
+      <li><a href="#">Resources</a></li>
+    </ul>
+
+    <div class="nav__cta">
+      <a href="#courses" class="btn btn--primary">Start learning — Free</a>
+    </div>
+
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       HERO
+       ══════════════════════════════════════════ -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero__content">
+      <div class="hero__eyebrow" aria-label="12 structured courses available">12 Structured Courses</div>
+
+      <h1 id="hero-heading">Master <em>vector&nbsp;art</em> from the ground up</h1>
+
+      <p class="hero__desc">
+        Structured learning paths with hands-on projects to help you master Adobe Illustrator — from basic shapes to professional illustration, branding, and print design.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#courses" class="btn btn--primary btn--lg">Start learning — Free →</a>
+        <a href="#courses" class="btn btn--ghost btn--lg">Browse courses ↓</a>
+      </div>
+
+      <p class="hero__trust">
+        <strong>★★★★★</strong>&nbsp; Trusted by 4,800+ vector designers worldwide
+      </p>
+    </div>
+
+    <!-- Animated vector construction SVG -->
+    <svg class="hero__deco" viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Grid lines (faint) -->
+      <line x1="0" y1="170" x2="420" y2="170" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+      <line x1="210" y1="0" x2="210" y2="340" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+      <line x1="0" y1="85" x2="420" y2="85" stroke="rgba(255,255,255,0.03)" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="0" y1="255" x2="420" y2="255" stroke="rgba(255,255,255,0.03)" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="105" y1="0" x2="105" y2="340" stroke="rgba(255,255,255,0.03)" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="315" y1="0" x2="315" y2="340" stroke="rgba(255,255,255,0.03)" stroke-width="1" stroke-dasharray="4 6"/>
+
+      <!-- Secondary shape outline (partial polygon) -->
+      <path class="hero-deco__outline"
+        d="M80 260 L160 110 L280 90 L360 200 L320 290 L140 300 Z"
+        stroke="rgba(255,255,255,0.18)" stroke-width="1" fill="none"
+        stroke-dasharray="380" stroke-dashoffset="380"/>
+
+      <!-- Secondary curved shape -->
+      <path class="hero-deco__secondary"
+        d="M60 290 Q150 180 240 160 Q330 140 380 240"
+        stroke="rgba(255,140,0,0.25)" stroke-width="1.5" fill="none" stroke-linecap="round"
+        stroke-dasharray="300" stroke-dashoffset="300"/>
+
+      <!-- Main bezier path — draws on -->
+      <path class="hero-deco__main-path"
+        d="M60 290 C60 220 120 140 200 110 C280 80 360 140 380 220"
+        stroke="#ff8c00" stroke-width="2.5" fill="none" stroke-linecap="round"
+        stroke-dasharray="520" stroke-dashoffset="520"/>
+
+      <!-- Handle group (floats gently) -->
+      <g class="hero-deco__handle-group">
+        <!-- Handle line: anchor 1 to control 1 -->
+        <line x1="60" y1="290" x2="60" y2="220" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+        <!-- Handle endpoint 1 -->
+        <circle cx="60" cy="220" r="3.5" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+
+        <!-- Handle lines: anchor 2 to controls -->
+        <line x1="200" y1="110" x2="120" y2="140" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+        <line x1="200" y1="110" x2="280" y2="80" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+        <!-- Handle endpoints 2 -->
+        <circle cx="120" cy="140" r="3.5" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+        <circle cx="280" cy="80" r="3.5" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+
+        <!-- Handle line: anchor 3 to control -->
+        <line x1="380" y1="220" x2="360" y2="140" stroke="rgba(255,255,255,0.35)" stroke-width="1"/>
+        <circle cx="360" cy="140" r="3.5" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+      </g>
+
+      <!-- Anchor points (diamond = selected, hollow = unselected) -->
+      <!-- Anchor 1: selected (orange) -->
+      <rect x="54" y="284" width="12" height="12" transform="rotate(45 60 290)" fill="#0f0e0d" stroke="#ff8c00" stroke-width="2"/>
+      <!-- Anchor 2: unselected -->
+      <rect x="194" y="104" width="12" height="12" transform="rotate(45 200 110)" fill="#0f0e0d" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+      <!-- Anchor 3: unselected -->
+      <rect x="374" y="214" width="12" height="12" transform="rotate(45 380 220)" fill="#0f0e0d" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+
+      <!-- Floating node dots -->
+      <circle class="hero-deco__anchor-dot" cx="160" cy="130" r="4" fill="#ff8c00"/>
+      <circle cx="300" cy="170" r="3" fill="rgba(255,255,255,0.4)"/>
+      <circle cx="240" cy="280" r="2.5" fill="rgba(255,255,255,0.3)"/>
+      <circle cx="130" cy="240" r="2" fill="rgba(255,255,255,0.25)"/>
+      <circle cx="340" cy="100" r="2" fill="rgba(255,140,0,0.4)"/>
+
+      <!-- Pen tool cursor -->
+      <g class="hero-deco__cursor" transform="translate(370, 208)">
+        <path d="M0 0 L18 6 L10 14 L4 20 L0 14 Z" fill="#0f0e0d" stroke="white" stroke-width="1.2"/>
+        <line x1="4" y1="16" x2="0" y2="24" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="8" cy="4" r="2" fill="#ff8c00"/>
+      </g>
+
+      <!-- Artboard corner indicators -->
+      <line x1="40" y1="60" x2="40" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+      <line x1="40" y1="60" x2="60" y2="60" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+      <line x1="380" y1="60" x2="380" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+      <line x1="380" y1="60" x2="360" y2="60" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+    </svg>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       STATS BAR
+       ══════════════════════════════════════════ -->
+  <div class="stats-bar" aria-label="Course statistics">
+    <div class="stats-bar__inner">
+      <div class="stat">
+        <span class="stat__value" data-target="12">12</span>
+        <span class="stat__label">Courses</span>
+      </div>
+      <div class="stat__divider" aria-hidden="true"></div>
+      <div class="stat">
+        <span class="stat__value" data-target="168">168</span>
+        <span class="stat__label">Lessons</span>
+      </div>
+      <div class="stat__divider" aria-hidden="true"></div>
+      <div class="stat">
+        <span class="stat__value" data-target="18.3hr">18.3hr</span>
+        <span class="stat__label">Video Content</span>
+      </div>
+      <div class="stat__divider" aria-hidden="true"></div>
+      <div class="stat">
+        <span class="stat__value" data-target="22">22</span>
+        <span class="stat__label">Quizzes</span>
+      </div>
+      <div class="stat__divider" aria-hidden="true"></div>
+      <div class="stat">
+        <span class="stat__value" data-target="3">3</span>
+        <span class="stat__label">Skill Levels</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       CONTENT AREA (sidebar + grid)
+       ══════════════════════════════════════════ -->
+  <div class="content-area" id="courses">
+
+    <!-- SIDEBAR FILTERS -->
+    <aside class="sidebar" aria-label="Course filters">
+
+      <div class="sidebar__section">
+        <div class="sidebar__title">Level</div>
+        <ul class="filter-list" id="level-filters" role="list">
+          <li class="filter-item active" data-filter="level" data-value="all" role="listitem" tabindex="0" aria-pressed="true">
+            <span class="filter-item__dot" style="background:#ff8c00" aria-hidden="true"></span>
+            <span class="filter-item__label">All levels</span>
+            <span class="filter-item__count">12</span>
+          </li>
+          <li class="filter-item" data-filter="level" data-value="Beginner" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#16a34a" aria-hidden="true"></span>
+            <span class="filter-item__label">Beginner</span>
+            <span class="filter-item__count">3</span>
+          </li>
+          <li class="filter-item" data-filter="level" data-value="Intermediate" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#d97706" aria-hidden="true"></span>
+            <span class="filter-item__label">Intermediate</span>
+            <span class="filter-item__count">4</span>
+          </li>
+          <li class="filter-item" data-filter="level" data-value="Advanced" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#dc2626" aria-hidden="true"></span>
+            <span class="filter-item__label">Advanced</span>
+            <span class="filter-item__count">5</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sidebar__section">
+        <div class="sidebar__title sidebar__title--topic" title="Color indicates topic type">Topic</div>
+        <ul class="filter-list" id="topic-filters" role="list">
+          <li class="filter-item active" data-filter="topic" data-value="all" role="listitem" tabindex="0" aria-pressed="true">
+            <span class="filter-item__dot" style="background:#ff8c00" aria-hidden="true"></span>
+            <span class="filter-item__label">All topics</span>
+            <span class="filter-item__count">12</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Interface" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#60a5fa" aria-hidden="true"></span>
+            <span class="filter-item__label">Interface</span>
+            <span class="filter-item__count">1</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Drawing" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#a78bfa" aria-hidden="true"></span>
+            <span class="filter-item__label">Drawing</span>
+            <span class="filter-item__count">2</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Color" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#f472b6" aria-hidden="true"></span>
+            <span class="filter-item__label">Color</span>
+            <span class="filter-item__count">2</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Typography" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#34d399" aria-hidden="true"></span>
+            <span class="filter-item__label">Typography</span>
+            <span class="filter-item__count">1</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Workflow" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#fb923c" aria-hidden="true"></span>
+            <span class="filter-item__label">Workflow</span>
+            <span class="filter-item__count">1</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Branding" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#facc15" aria-hidden="true"></span>
+            <span class="filter-item__label">Branding</span>
+            <span class="filter-item__count">1</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="UI Design" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#38bdf8" aria-hidden="true"></span>
+            <span class="filter-item__label">UI Design</span>
+            <span class="filter-item__count">1</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Pattern" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#86efac" aria-hidden="true"></span>
+            <span class="filter-item__label">Pattern</span>
+            <span class="filter-item__count">1</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Print" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#fca5a5" aria-hidden="true"></span>
+            <span class="filter-item__label">Print</span>
+            <span class="filter-item__count">1</span>
+          </li>
+          <li class="filter-item" data-filter="topic" data-value="Illustration" role="listitem" tabindex="0" aria-pressed="false">
+            <span class="filter-item__dot" style="background:#c084fc" aria-hidden="true"></span>
+            <span class="filter-item__label">Illustration</span>
+            <span class="filter-item__count">1</span>
+          </li>
+        </ul>
+      </div>
+
+      <button class="clear-filters" id="clear-btn" aria-label="Clear all filters">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Clear filters
+      </button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" aria-label="Courses">
+      <div class="toolbar">
+        <div class="results-count" aria-live="polite" aria-atomic="true">
+          Showing <span id="count-display"><strong>12</strong> courses</span>
+        </div>
+        <div class="view-toggle" role="group" aria-label="View layout">
+          <button class="view-btn active" id="grid-btn" title="Grid view" aria-label="Grid view" aria-pressed="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="6" height="6" rx="1" fill="currentColor"/>
+              <rect x="9" y="1" width="6" height="6" rx="1" fill="currentColor"/>
+              <rect x="1" y="9" width="6" height="6" rx="1" fill="currentColor"/>
+              <rect x="9" y="9" width="6" height="6" rx="1" fill="currentColor"/>
+            </svg>
+          </button>
+          <button class="view-btn" id="list-btn" title="List view" aria-label="List view" aria-pressed="false">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="1" y="2" width="14" height="2.5" rx="1" fill="currentColor"/>
+              <rect x="1" y="6.5" width="14" height="2.5" rx="1" fill="currentColor"/>
+              <rect x="1" y="11" width="14" height="2.5" rx="1" fill="currentColor"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="courses-grid" id="courses-grid" aria-label="Course listings">
+        <!-- Rendered by main.js -->
+      </div>
+
+      <div class="empty-state" id="empty-state" role="status">
+        <h3>No courses found</h3>
+        <p>Try adjusting your filters to see more results.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Pricing section removed — all content is free -->
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__grid">
+
+      <!-- Brand column -->
+      <div class="footer__brand">
+        <div class="footer__logo" aria-label="Illustrator Academy">
+          <div class="footer__logo-mark" aria-hidden="true">Ai</div>
+          <span class="footer__logo-text">Illustrator Academy</span>
+        </div>
+        <p class="footer__tagline">Master vector design at your own pace.</p>
+        <p class="footer__copy">© 2026 Illustrator Academy</p>
+      </div>
+
+      <!-- Courses column -->
+      <div>
+        <div class="footer__col-heading">Courses</div>
+        <ul class="footer__links" role="list">
+          <li><a href="#courses">For Beginners</a></li>
+          <li><a href="#courses">For Intermediate</a></li>
+          <li><a href="#courses">For Advanced</a></li>
+          <li><a href="#courses">All Courses</a></li>
+        </ul>
+      </div>
+
+      <!-- Platform column -->
+      <div>
+        <div class="footer__col-heading">Platform</div>
+        <ul class="footer__links" role="list">
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Resources</a></li>
+        </ul>
+      </div>
+
+      <!-- Company column -->
+      <div>
+        <div class="footer__col-heading">Company</div>
+        <ul class="footer__links" role="list">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /.footer__grid -->
+
+    <div class="footer__bottom">
+      <span class="footer__bottom-text">Built for designers, by designers</span>
+      <div class="footer__social" aria-label="Social media links">
+
+        <!-- Twitter/X -->
+        <a href="#" class="footer__social-link" aria-label="Follow on X (Twitter)">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M12.6 2h2.4L9.84 6.88 16 14H11.2L7.44 9.76 3.12 14H.72l5.52-5.28L0 2h4.92l3.4 4.84L12.6 2zm-.84 10.8h1.32L4.32 3.36H2.88l8.88 9.44z" fill="currentColor"/>
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="#" class="footer__social-link" aria-label="Follow on Instagram">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="8" cy="8" r="3.5" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="11.5" cy="4.5" r="1" fill="currentColor"/>
+          </svg>
+        </a>
+
+        <!-- YouTube -->
+        <a href="#" class="footer__social-link" aria-label="Watch on YouTube">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <rect x="1" y="3" width="14" height="10" rx="3" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M6.5 5.5l4 2.5-4 2.5V5.5z" fill="currentColor"/>
+          </svg>
+        </a>
+
+      </div>
+    </div><!-- /.footer__bottom -->
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       BACK TO TOP
+       ══════════════════════════════════════════ -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+      <path d="M9 14V4M4 9l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>
